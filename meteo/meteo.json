@@ -1,12 +1,12 @@
 {
   "station": "Veltruby Meteo",
-  "temperature": 4.88,
-  "humidity": 86.3,
-  "pressure": 988.5,
+  "temperature": 4.94,
+  "humidity": 86.6,
+  "pressure": 988.3,
   "rain_today": 0.2794,
   "rain_week": 14.5288,
   "rain_month": 28.7782,
   "rain_year": 200.3298,
-  "updated": "18.12.2026 12:10:20",
-  "timestamp": 1797592220
+  "updated": "18.12.2026 12:20:23",
+  "timestamp": 1797592823
 }
